@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local research inputs (not for redistribution)
+ballots_private.csv
+round_totals.csv
