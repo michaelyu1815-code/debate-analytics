@@ -21,3 +21,7 @@ Two WUDCs account for about 86% of debates. Position assignment, motion variatio
 
 ## Next steps
 Verify sources, define the sampling frame, expand tournament coverage, run robustness checks and obtain review before depositing a working paper or claiming a formal publication.
+
+## Expansion v0.2 — December 14, 2026
+
+The expanded descriptive sample covers 8 tournaments, 47 preliminary rounds, 1,631 debates and 6,524 team-round observations. The original pilot above is retained for provenance. Four new tournament sources are recorded in [aggregate_expansion_v02.csv](aggregate_expansion_v02.csv). Integer totals are uniquely reconstructed from published two-decimal means and debate counts and checked against six points per debate. Independent ballot-level cross-checks remain pending. Pooled means (OG, OO, CG, CO): 1.562, 1.687, 1.334, 1.416. The original adjusted model is unchanged.
